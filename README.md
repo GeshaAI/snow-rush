@@ -4,6 +4,8 @@
 
 An offline sled racer with 50 tracks, five AI rivals, jumps, boosts and a minimap. Tracks unlock one at a time when you finish a race. Adjust steering sensitivity, switch between English and Russian, and race in portrait or landscape.
 
+**[Play Snow Rush 2.2 in your browser](https://geshaai.github.io/snow-rush/)** · No installation. Requires WebGL.
+
 **[Download the Android test build](../../releases/tag/v2.2)**  
 The APK is signed and installed in Astra's Android 13 emulator, but the game did not reach its menu because WebView crashed. Launch on real Android devices is not verified. This is a test build, not a stable Android release.
 
