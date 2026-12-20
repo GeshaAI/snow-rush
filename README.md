@@ -1,26 +1,38 @@
-<img src="icon.png" alt="Snow Rush icon" width="100">
+<img src="icon.png" alt="Snow Rush icon" width="88">
 
-# Snow Rush 2.2 · Снежный вираж
+# Snow Rush 2.4 · Last Descent 🛷
 
-An offline sled racer with 50 tracks, five AI rivals, jumps, boosts and a minimap. Tracks unlock one at a time when you finish a race. Adjust steering sensitivity, switch between English and Russian, and race in portrait or landscape.
+Race five rivals down 50 tracks, from the rooftops of New York to the salt flats of Uyuni. Take a risky shortcut, launch off a ramp, or take the safer route and make up time with turbo.
 
-**[Play Snow Rush 2.2 in your browser](https://geshaai.github.io/snow-rush/)** · No installation. Requires WebGL.
+**[▶ Play 2.4 in your browser](https://geshaai.github.io/snow-rush/SnowRush_24.html)** · **[⬇ Download 2.4 HTML](https://raw.githubusercontent.com/GeshaAI/snow-rush/main/SnowRush_24.html)** · **[🎬 Watch gameplay (v2.0)](https://github.com/GeshaAI/snow-rush/releases/download/v2.2/SnowRush_Gameplay_v2.0.mp4)**
 
-**[Download the Android test build](../../releases/tag/v2.2)**  
-The APK is signed and installed in Astra's Android 13 emulator, but the game did not reach its menu because WebView crashed. Launch on real Android devices is not verified. This is a test build, not a stable Android release.
+- **Graphics update:** new snow detail, sled tracks, lighting, and shadows across the campaign. New York, Atlantis, and Uyuni got extra scenery work.
+- **Play your way:** touch or keyboard, portrait or landscape, English or Russian. Use **Light Graphics** if your device struggles.
+- **Single player, no install:** save the HTML file and open it in a WebGL-enabled browser to play offline. Progress might not carry over between URLs and downloaded copies.
 
-### Gameplay preview
+### Art direction
 
-These frames and the 15-second clip are from version 2.0. They show the racing experience, not the new 2.2 features.
+These three images are **concept art**, not in-game screenshots.
 
-<img src="gameplay-city.jpg" alt="Snow Rush gameplay screenshot 1" width="215"> <img src="gameplay-02.jpg" alt="Snow Rush gameplay screenshot 2" width="215">
+| New York | Atlantis | Uyuni |
+| :---: | :---: | :---: |
+| <img src="art/01_SnowRush_NewYork.jpg" alt="New York drawbridge concept" width="290"> | <img src="art/02_SnowRush_Atlantis.jpg" alt="Atlantis underwater course concept" width="290"> | <img src="art/03_SnowRush_Uyuni.jpg" alt="Uyuni sunset concept" width="290"> |
 
-[Watch or download the gameplay clip](../../releases/tag/v2.2).
+### Real gameplay
+
+<img src="gameplay-city.jpg" alt="City race in Snow Rush v2.0" width="280"> <img src="gameplay-02.jpg" alt="A second racing scene in Snow Rush v2.0" width="280">
+
+[Download the 15-second MP4](https://github.com/GeshaAI/snow-rush/releases/download/v2.2/SnowRush_Gameplay_v2.0.mp4). The clip and screenshots were recorded in **2.0**, before the graphics update.
+
+### Older versions
+
+[2.3 browser archive](https://geshaai.github.io/snow-rush/SnowRush_23.html) · [2.2 browser build](https://geshaai.github.io/snow-rush/) · [2.2 experimental Android APK](https://github.com/GeshaAI/snow-rush/releases/tag/v2.2). The experimental APK installed on an Android 13 emulator but did not reach the menu. There is no 2.4 APK.
 
 ### По-русски
 
-Офлайн-гонки на санках: 50 трасс, пять ботов, прыжки, турбо и мини-карта. Трассы открываются по порядку после финиша. В меню есть RU/EN и настройка чувствительности.
+**«Снежный вираж 2.4: Последний спуск»** — одиночные гонки на санках. 50 трасс, пять ботов, развилки, прыжки и турбо. Обновили снег и свет на всей кампании, а Нью-Йорк, Атлантиду и Уюни доработали отдельно. Положение экрана и язык можно менять; для слабого устройства есть режим «Лёгкая графика».
 
-**APK тестовый:** установился на эмуляторе Android 13, но игра не запустилась из-за сбоя WebView. На реальных устройствах запуск пока не подтверждён.
+**[Играть в 2.4](https://geshaai.github.io/snow-rush/SnowRush_24.html)** · **[Скачать HTML для офлайна](https://raw.githubusercontent.com/GeshaAI/snow-rush/main/SnowRush_24.html)**
 
-If you like the project, a GitHub star helps others find it.
+**⭐ Enjoyed a run? Give the repo a star and tell us which track should get a visual upgrade next.**  
+**Понравилась игра? Поставь звёздочку и скажи, какую трассу улучшить следующей.**
